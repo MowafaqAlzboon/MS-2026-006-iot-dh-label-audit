@@ -1,0 +1,15 @@
+Split,Features,Model,Accuracy (mean),Accuracy (min),Accuracy (max),F1 (attack),ROC AUC
+random,duration only,Stump (flow duration only),0.9999,0.9999,0.9999,0.99988,0.99991
+random,all 16,Random Forest,0.99987,0.99987,0.99987,0.99986,0.99999
+random,all 16,XGBoost,0.99942,0.99942,0.99942,0.99935,1.0
+random,all 16,LightGBM,0.99968,0.99968,0.99968,0.99964,1.0
+random,no duration or rates,Random Forest,0.91912,0.91912,0.91912,0.91165,0.97386
+random,no duration or rates,XGBoost,0.91784,0.91784,0.91784,0.91026,0.97401
+random,no duration or rates,LightGBM,0.91929,0.91929,0.91929,0.9118,0.97483
+unseen sources,duration only,Stump (flow duration only),0.99991,0.99987,0.99994,0.9999,0.99992
+unseen sources,all 16,Random Forest,0.99991,0.99987,0.99993,0.9999,1.0
+unseen sources,all 16,XGBoost,0.99954,0.99932,0.99982,0.99948,1.0
+unseen sources,all 16,LightGBM,0.99941,0.99871,0.99981,0.99933,1.0
+unseen sources,no duration or rates,Random Forest,0.9175,0.90949,0.92166,0.9099,0.9715
+unseen sources,no duration or rates,XGBoost,0.91619,0.90767,0.92061,0.90849,0.9722
+unseen sources,no duration or rates,LightGBM,0.91742,0.90953,0.92168,0.9099,0.97289

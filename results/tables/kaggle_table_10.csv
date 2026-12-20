@@ -1,0 +1,7 @@
+Rule,Definition,Rows,Share flagged,Cohen's kappa
+R1,Transmitted bytes above zero and received bytes above 5 times the transmitted bytes; all rows,47887045.0,0.3841,-0.0723
+R1b,Received bytes above 5 times the transmitted bytes; only rows with both above zero,29124638.0,0.6316,-0.0492
+R2 (factor 2),As R1 with a factor of 2; all rows,47887045.0,0.5557,-0.091
+R2 (factor 10),As R1 with a factor of 10; all rows,47887045.0,0.1734,-0.1542
+R3,As R1; only UDP rows to port 5683 (CoAP),47353093.0,0.3884,-0.0792
+Duration threshold,Duration at most 0.018395 s; all rows,47887045.0,0.4418,0.9998

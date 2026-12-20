@@ -1,0 +1,13 @@
+Check,Rows,Out of
+Rows of the Version 1 file,15817209.0,15817209.0
+Rows of the Version 2 file (same SHA-256 fingerprint as Version 1: one and the same file),15817209.0,15817209.0
+Labeled rows of Versions 1 and 2,104345.0,15817209.0
+Unlabeled rows of Versions 1 and 2,15712864.0,15817209.0
+Labeled rows of Versions 1 and 2: normal,63561.0,104345.0
+Labeled rows of Versions 1 and 2: attack,40784.0,104345.0
+"Labeled rows of Versions 1 and 2 found in DDoS SDN, in any order",104345.0,104345.0
+Labeled rows of Versions 1 and 2 equal to DDoS SDN in all 23 columns at the same position,104345.0,104345.0
+Control: unlabeled rows of Versions 1 and 2 found in DDoS SDN,0.0,15712864.0
+Distinct rows among the labeled rows,99254.0,104345.0
+Version 3 rows found in DDoS SDN,0.0,47887045.0
+Version 3 rows with an IP address of DDoS SDN,0.0,47887045.0

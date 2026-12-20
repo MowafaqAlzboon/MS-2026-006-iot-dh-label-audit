@@ -1,0 +1,10 @@
+Quantity,Value
+Version 3 rows in the 2% sample,959454.0
+Attack share in the sample,0.4418
+Source addresses in the sample,7147.0
+Source addresses in all Version 3 rows,12035.0
+Source addresses in the labeled rows of Version 1,19.0
+Features used for Version 3,16.0
+Numeric features used for Version 1,20.0
+Source-disjoint splits,5.0
+Share of sources (Version 3) held out in each split,0.2
