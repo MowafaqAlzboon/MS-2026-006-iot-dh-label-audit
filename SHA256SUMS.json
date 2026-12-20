@@ -1,0 +1,20 @@
+{
+ "LICENSE": "d0bec7f053a699092952618ba49b06af9d8f383252081996725aa58f4e46e55a",
+ "README.md": "d71501e8bce99a5ff210ff2f20e7a7fcef1495d3fbf9c986445860228f0b4d84",
+ "RESULT.md": "7b84056ceca4048068027951d421876862b40be47703fbb9a181bbb99a3cd869",
+ "code/amplification.py": "828c419f7c8866f738b75e1205a79f754e2de33fa80850ebaa0f193f3c4a91b5",
+ "code/impact_checks.py": "d466df11a42c3673ca043e22d792ff7567a01943146a0e414f97b633e2a3827b",
+ "code/label_audit.py": "a8fcae8b696a1453ad801576488e39a403e8d98cf14d477032459b5476e0b571",
+ "code/local_checks.py": "f285c1b3b2903a70a1ee014df832ebb6479caf974e241c22177d56e4c1db0c01",
+ "code/v3_fingerprint.py": "74dbeff4a0d86b8f00b3bc59e5da11e022132a68540abe7cf23c4248ddb13571",
+ "results/tables/kaggle_table_1.csv": "cb8986b6e7e8d3a254be108ce132cbcaef835eb31413dcb408fde42dea31759e",
+ "results/tables/kaggle_table_10.csv": "8a4844cfe0d9973b1f970a1b013d5a6a5013d7df5c4832fe68db88602eb8a289",
+ "results/tables/kaggle_table_2.csv": "f30b7a98c69b072604b206a9ce36dfdc62a0dbfc0fb801da2ccf6498d17a96a4",
+ "results/tables/kaggle_table_3.csv": "bfb2b020232e134885a89dddcbfe73367e28f19d0dc75656fae7a80d43b45542",
+ "results/tables/kaggle_table_4.csv": "d78063c530259a2c2be282f3d6af723458a6c32d63988aa5c033c092068ac933",
+ "results/tables/kaggle_table_5.csv": "1398f80e1429ff81d30216f6a3a00a3dd54990b03568c771065ae0287ff4a8d3",
+ "results/tables/kaggle_table_6.csv": "b7c34690fc82919d54f2028a66349461d9bd1ead746cc479461ffcd923e5e6a6",
+ "results/tables/kaggle_table_7.csv": "9b1b16c9189a7208ad540313e4babcaab54b2e849d63aa9e464e2e7e5509a30c",
+ "results/tables/kaggle_table_8.csv": "2c92aa2dfda89d1027ad0d7d2909f8e48842ff3f48ce2ddac03db17c16e68dab",
+ "results/tables/kaggle_table_9.csv": "e93b96075979f2b782d7ec215db3d873d43a56d3b2f3ffc53749a0ddff3d318f"
+}
