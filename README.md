@@ -2,7 +2,7 @@
 
 Code and aggregated results of the study **What Do IoT-DH Labels Measure? A Provenance Audit of a Honeypot DDoS Dataset** (MS-2026-006).
 
-Author: Mowafaq Salem Alzboon, Department of Medical Sciences, College of Applied Medical Sciences, Amman Arab University, Jordan (m.alzboon@aau.edu.jo).
+Author: Maen Alrashdan (ORCID: https://orcid.org/0000-0003-0451-7886), Department of Cybersecurity, Faculty of Information Technology, Jadara University, Jordan (dr.maen@jadara.edu.jo).
 
 ## Contents
 - `code/` — the analysis code.
