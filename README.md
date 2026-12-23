@@ -24,6 +24,14 @@ IoT-DH Versions 1 and 2 (Mendeley Data, https://doi.org/10.17632/8dns3xbckv.1 an
 
 The audit ran as Kaggle notebooks on the full files. The result tables in `results/tables/` are the ones reported in the article and its supplementary material.
 
+## Supplementary tables of the paper
+
+`results/supplementary/` holds the ten tables the paper cites as Supplementary Tables S1 to S10,
+under the numbers the text uses, together with `PROVENANCE.json`, which names the run file each
+one was taken from. They were deposited on 23 December 2026, after two independent reviews found
+that the paper cited supplementary tables a reader could not reach. Each is a copy of a table of
+the run already described above; nothing here is a new computation.
+
 ## License
 Code: MIT License. Result tables: CC BY 4.0.
 

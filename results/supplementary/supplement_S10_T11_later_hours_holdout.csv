@@ -1,0 +1,6 @@
+Feature set,Model,Accuracy,F1 (attack),ROC AUC
+duration only,One threshold on dur,0.99995,0.99995,0.99995
+all 16,Random Forest,0.99996,0.99996,1.0
+all 16,XGBoost,0.99972,0.99971,1.0
+all 16,LightGBM,0.99985,0.99985,1.0
+no duration or rates,Random Forest,0.93668,0.93395,0.97904

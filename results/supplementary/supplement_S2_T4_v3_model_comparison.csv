@@ -1,0 +1,5 @@
+Model,Accuracy,Accuracy (min),Accuracy (max),F1,ROC AUC
+Stump (flow duration only),0.99991,0.99987,0.99994,0.9999,0.99992
+Random Forest,0.99991,0.99987,0.99993,0.9999,1.0
+XGBoost,0.99954,0.99932,0.99982,0.99948,1.0
+LightGBM,0.99941,0.99871,0.99981,0.99933,1.0

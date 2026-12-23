@@ -1,0 +1,12 @@
+{
+ "S1": "03_results/lab/experiments/X1/imports/T3_v3_threshold.csv",
+ "S2": "03_results/lab/experiments/X1/imports/T4_v3_model_comparison.csv",
+ "S3": "03_results/lab/experiments/X1/imports/T5_v1_baselines.csv",
+ "S4": "03_results/lab/experiments/X1/imports/T7_reach.csv",
+ "S5": "03_results/lab/experiments/X1/imports/T6_v3_timestamps.csv",
+ "S6": "03_results/lab/experiments/X1/imports/T9_v3_description.csv",
+ "S7": "03_results/lab/experiments/X1/imports/T10_single_feature_f1_v3.csv",
+ "S8": "03_results/lab/experiments/X1/imports/T8_samples.csv",
+ "S9": "03_results/tables/kaggle_table_10.csv",
+ "S10": "03_results/lab/experiments/X1/imports/T11_later_hours_holdout.csv"
+}

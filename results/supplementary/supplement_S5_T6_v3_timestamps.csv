@@ -1,0 +1,10 @@
+quantity,value
+Rows with a time of day only,32312773
+Rows with a month and a day,15574272
+Share with a month and a day,0.3252
+Rows with a year,0
+Days covered by the dated rows,26
+Backward time steps inside the dated rows,4672
+Backward steps longer than 1 hour inside the dated rows,296
+Largest backward step inside the dated rows (days),21.4
+Share of dated rows on September 17 and 18,0.7335

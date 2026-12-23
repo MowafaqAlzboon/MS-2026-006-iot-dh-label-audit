@@ -1,0 +1,9 @@
+Quantity,Value
+Version 3 rows read,47887045
+Rows labelled normal (0),26736809
+Rows labelled attack (1),21150236
+"Labelled rows, 0 and 1 together",47887045
+Rows with no label,0
+Numeric columns read by the audit,13
+Those columns,pktcount; bytecount; dur; dport; sport; tx_bytes; rx_bytes; tx_kbps; rx_kbps; tot_kbps; dur_nsec; pktrate; port_no
+Columns excluded from the model by name,label; src; dt

@@ -1,0 +1,15 @@
+Feature,"F1, stratified 80/20","F1, source addresses apart"
+Protocol,0.00193,0.0
+bytecount,0.88651,0.87697
+dport,0.00136,0.0
+dur,0.99997,0.99987
+dur_nsec,0.99997,0.99987
+pktcount,0.09244,0.08776
+pktrate,0.99691,0.99694
+port_no,0.00079,0.0
+rx_bytes,0.85178,0.84969
+rx_kbps,0.97391,0.98459
+sport,0.43702,0.4327
+tot_kbps,0.99526,0.99499
+tx_bytes,0.55348,0.54526
+tx_kbps,0.01117,0.01031

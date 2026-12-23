@@ -1,0 +1,17 @@
+Quantity,Value
+V3 rows,47887045
+V3 normal rows,26736809
+V3 attack rows,21150236
+Best exact threshold on dur (s),0.018395
+Disagreements in all,4320
+Disagreements with dur > 0,1764
+Disagreements with dur = 0 (labeled normal),2556
+Agreement,0.99990979
+Shortest normal flow with dur > 0 (s),0.018115
+Longest attack flow (s),0.018406
+Zero-duration flows,1009044
+Zero-duration flows labeled attack,1006488
+Agreement with the rounded threshold 0.018 s,0.999432
+F1 (attack) with the rounded threshold 0.018 s,0.999357
+"Registered prediction for the threshold, lower bound (s); not met",1.6
+"Registered prediction for the threshold, upper bound (s); not met",1.7
